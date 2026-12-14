@@ -1,0 +1,1 @@
+<div class="info-panel"><h2>Halaman tidak ditemukan</h2><p>Rute yang diminta belum tersedia.</p><a class="button-link" href="<?= e(app_url('dashboard')) ?>">Kembali</a></div>
